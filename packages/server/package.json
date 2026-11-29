@@ -54,7 +54,7 @@
   },
   "devDependencies": {
     "@types/node": "^26.6.6",
-    "ioredis": "^6.0.0",
+    "ioredis": "^6.1.0",
     "typescript": "^5.9.0",
     "vitest": "^2.1.0"
   },
