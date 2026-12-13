@@ -34,7 +34,7 @@
     "dist"
   ],
   "dependencies": {
-    "@noble/curves": "^2.0.0",
+    "@noble/curves": "^2.5.0",
     "@noble/hashes": "^2.0.0"
   },
   "devDependencies": {
