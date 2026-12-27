@@ -47,7 +47,7 @@
   },
   "devDependencies": {
     "@types/node": "^26.6.6",
-    "typescript": "^5.9.0",
+    "typescript": "^7.1.2",
     "vitest": "^2.1.0"
   },
   "peerDependencies": {
